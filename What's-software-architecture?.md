@@ -1,0 +1,5 @@
+On software engineering, there are two identical terms for describing how components depends on each other, both software architecture and software project design can be used as synonyms and they can be defined as not only the general description of how components relate with each other but also the detailed aspects for each of them.
+
+Software project design is incredible useful and is responsible for future-proofing and enhancing deliveries efficiency. Although project design is the start-point of each development, it must be respected and updated in order to maintain the project's quality and patterns.
+
+Software architecture consists of patterns that are used granting consistency and easy to understand structures. Widely used software architectures are micro services, two and three layer/tier architecture.
