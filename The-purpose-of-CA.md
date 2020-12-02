@@ -1,0 +1,3 @@
+Other than people usually think about the purpose of developing a clean architecture, the true intention is to reduce the labor amount needed in order to support operation and to fulfill new requests by implementing new functionalities.
+
+Sometimes the system gets rotten in a way that, to implement new functionalities or to solve existing issues, its needed a great amount of effort in order to achieve. This happens because the system is coupled together in a way that, a simple change will require not only code duplication, but also, changes in a lot of different parts of the software, increasing not only the time needed to deliver what's asked but also the amount of bugs appearance, applying also risk into software updates.
