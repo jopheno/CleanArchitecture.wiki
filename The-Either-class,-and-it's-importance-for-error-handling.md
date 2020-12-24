@@ -5,13 +5,13 @@ The _Either_ class is widely used in _TypeScript_ because the language does not 
 Here are some advantages of using Either objects to handle simple errors:
 
 * Easy to setup
-* Easy to understand it's functionality
+* Easy to understand its functionality
 * Generate much more readable code
 * Reduces a lot of runtime exceptions to be handle
 
 There are also some minor disadvantages:
 
-* Every time it's used, it needs to be imported
+* Every time its used, it needs to be imported
 * The implementation of the Either design pattern may vary
 * Different implementations may not be compatible due to varying implementation
 
