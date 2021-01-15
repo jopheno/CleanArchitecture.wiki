@@ -1,0 +1,3 @@
+In order to verify that the implementation is indeed behaving as expected, test cases are written down in order to evaluate its correctness. The name test double comes from 'stunt doubles' the movie actors responsible for recording the action scenes that requires high-skilled actors in order for doing - jumping out of a building or passing through a glass window. When testing the application, these doubles may be really useful once there are some parts of the system that may not be able to be used for testing purposes, such as a database repository or a service for sending e-mails.
+
+With test doubles, it's possible for creating a fake object to be used for test purposes only and that will ensure the interaction between different objects.
