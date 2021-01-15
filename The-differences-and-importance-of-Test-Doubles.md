@@ -15,4 +15,15 @@ Usage example: Normally used to simulate interactions with other systems like a 
 ## Stubs
 
 These objects are developed having in mind a limited behavior it must attend for passing the tests, different from Fake Objects that actually works, Stubs are hard-coded answers based on the questions provided.
-Usage example: Objects which must be tested based on their state.
+Usage example: Objects which must be tested based on their state only.
+
+## Spies
+
+Generally they extends production class implementation adding new logging functionalities or debug operations that can be performance-expensive for using in a production environment.
+Usage example: An integration test that evaluates whether the database connection is present, and if so, logs executed queries information and that also verifies whether the connection is good enough (presenting low latency and high speed). Tests that shall not be executed in a production environment since it can cause performance issues due to logging.
+
+## Mocks
+
+These objects are the most trick between the doubles, this is because they can be implemented extending the functionality of production class implementations as well as fake objects. The main difference between using mocks and the others test doubles is that they are able to track down which methods should be called from a mocked object on a determinate situation, and this is really important once even when executing a wrong number of times the same method the result may be the same, however with a far worse performance. Another usage for mocks is to verify that the parameters are being passed in a correct way (it sounds an obvious test, however, it's not, once as the time goes by, this kind of stuff changes and may provoke errors if a lot of different parts of code).
+Usage example: A custom chart that retrieves a huge amount of information from a database is asking for the same data twice in the database, and once the data amount is huge, the wrong solution (which will not pass on this kind of test) will present a much worst performance.
+
